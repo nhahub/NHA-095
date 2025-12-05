@@ -1,4 +1,4 @@
-# # SignConnect 
+# SignConnect 
 SignConnect is an AI-powered communication system designed to seamlessly translate between **Sign Language, Text, and Voice**.
 It enables a full multimodal communication loop:
 
